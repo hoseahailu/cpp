@@ -1,14 +1,27 @@
-# Personal learning guide (not shared via git)
-HOW-TO-LEARN-CPP.md
-
 # Compiled binaries and object files
 *.o
 *.out
 *.exe
 
-# Common local executable names in this repo
-chapter1-intro/hello2
-chapter1-intro/cin
-chapter1-intro/variables
-chapter1-intro/hellobinaryfile
-chapter2-variables-datatypes/basic-io
+
+###Compiled files
+
+## C++
+
+# Chapter 1
+c++/chapter1-intro/hello2
+c++/chapter1-intro/cin
+c++/chapter1-intro/variables
+c++/chapter1-intro/hellobinaryfile
+c++/chapter1-intro/testfile-only/nameinput
+
+# Chapter 2
+c++/chapter2-variables-datatypes/basic-io
+c++/chapter2-variables-datatypes/input
+
+# Chapter 3
+c++/chapter3-scape-sequence/escape
+
+## C
+c/startingpoint
+c/startingpoint.dSYM
